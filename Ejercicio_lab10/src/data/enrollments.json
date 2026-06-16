@@ -1,0 +1,61 @@
+{
+    "count": 2,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "id": 4,
+            "student": {
+                "cui": 20250100,
+                "full_name": "PÉREZ LÓPEZ, JUAN",
+                "email": "jperez@gmail.com"
+            },
+            "workload": {
+                "id": 3,
+                "course": {
+                    "id": "c0d28e46-5d67-433d-8b65-14dc773d7865",
+                    "code": "2502116",
+                    "name": "ESTRUCTURA DE DATOS Y ALGORITMOS",
+                    "acronym": "EDA",
+                    "credits": "4.00",
+                    "year_display": "2do año",
+                    "semester_display": "III semestre"
+                },
+                "group": "A",
+                "laboratory": "lab01",
+                "teacher": {
+                    "full_name": "CORRALES DELGADO, CARLO",
+                    "email": null
+                }
+            },
+            "created": "2026-06-11T05:51:47.725798-05:00"
+        },
+        {
+            "id": 1,
+            "student": {
+                "cui": 20250100,
+                "full_name": "PÉREZ LÓPEZ, JUAN",
+                "email": "jperez@gmail.com"
+            },
+            "workload": {
+                "id": 1,
+                "course": {
+                    "id": "88430c3a-114e-4d8e-939d-c4c6c1dcc072",
+                    "code": "2502117",
+                    "name": "DESARROLLO DE APLICACIONES WEB",
+                    "acronym": "DAW",
+                    "credits": "4.00",
+                    "year_display": "2do año",
+                    "semester_display": "III semestre"
+                },
+                "group": "A",
+                "laboratory": "lab01",
+                "teacher": {
+                    "full_name": "ESCOBEDO QUISPE, RICHART",
+                    "email": null
+                }
+            },
+            "created": "2026-06-08T12:55:32.119878-05:00"
+        }
+    ]
+}
